@@ -2,10 +2,10 @@ export function WelcomeCard() {
   return (
     <div className="text-center py-8">
       <div className="text-6xl mb-4 animate-fade-in">⚡</div>
-      <h1 className="text-2xl font-bold text-foreground mb-2 animate-slide-up">
+      <h1 className="text-2xl font-bold text-foreground mb-2 animate-fade-in">
         PromptSpark
       </h1>
-      <p className="text-muted-foreground mb-6 animate-slide-up">
+      <p className="text-muted-foreground mb-6 animate-fade-in">
         Ignite your creativity with instant, actionable prompts
       </p>
       
