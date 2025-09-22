@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "PromptSpark",
+    "subtitle": "Built with Zara",
+    "description": "PromptSpark is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://9a92445b14dd4601919ca66abf1d0b5c-6nf1.vercel.app",
+    "splashImageUrl": "https://9a92445b14dd4601919ca66abf1d0b5c-6nf1.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://9a92445b14dd4601919ca66abf1d0b5c-6nf1.vercel.app/image.png",
+    "tagline": "PromptSpark",
+    "screenshotUrls": [
+      "https://9a92445b14dd4601919ca66abf1d0b5c-6nf1.vercel.app/screenshot.png",
+      "https://9a92445b14dd4601919ca66abf1d0b5c-6nf1.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://9a92445b14dd4601919ca66abf1d0b5c-6nf1.vercel.app/api/webhook"
+  }
+}

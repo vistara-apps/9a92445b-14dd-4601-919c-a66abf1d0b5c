@@ -1,0 +1,14 @@
+{
+  "name": "PromptSpark",
+  "description": "PromptSpark is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://9a92445b-14dd-4601-919c-a66abf1d0b5c.vercel.app",
+  "properties": {
+    "app": {
+      "name": "PromptSpark",
+      "description": "PromptSpark is a Base Mini App built with Zara.",
+      "url": "https://9a92445b-14dd-4601-919c-a66abf1d0b5c.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
